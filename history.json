@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.3.32",
+    "channel": "stable",
+    "buildId": "4a8331d0add532a8cf4ccafc29e29ed2d4eb436e94c19594f6c8df30c5d9c1d6",
+    "publishedAt": 1796769071337,
+    "fileCount": 8519,
+    "totalBytes": 873247249,
+    "notes": ""
+  },
+  {
     "version": "1.3.30",
     "channel": "stable",
     "buildId": "e726c4a1c7fb0a54a9e02a5d9242eb5f3eed1e2c45728ca0ca9873f322f7be06",
