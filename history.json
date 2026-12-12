@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.3.41",
+    "channel": "stable",
+    "buildId": "3a787ec84b1f5b6248159656d4e9b98d416c306f2d23182f0ef0ea9395918556",
+    "publishedAt": 1797099842527,
+    "fileCount": 9036,
+    "totalBytes": 883525081,
+    "notes": "تحديث ١.٣.٤١ — توزيع انتقالات عشوائية + إصلاح فشل التحديث"
+  },
+  {
     "version": "1.3.40",
     "channel": "stable",
     "buildId": "8e19a3899260959184606171a61cd9d5609ce1cc5683fece5baed2dc4b93a985",
